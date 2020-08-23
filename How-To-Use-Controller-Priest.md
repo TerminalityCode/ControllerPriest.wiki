@@ -25,7 +25,7 @@ Once you have booted up Controller Priest you will be created by a horrifically 
 
 Here we will quickly outline the different part of the tools.
 
-![Tool Labelled](https://raw.githubusercontent.com/TerminalityCode/ControllerPriest/master/Wiki/welcome_to_tool.PNG)
+![Tool Labelled](https://github.com/TerminalityCode/ControllerPriest/blob/master/Wiki/tool_labelling.png)
 
 1. The menu bar. Currently it has no particular function, you can exit or see the about section but that's about it. It's mainly there, should I wish to expand the tool with options and such.
 
